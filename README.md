@@ -53,18 +53,18 @@ directory:
 |---|---|---|
 | Linux x86-64 | glibc 2.28 or newer: RHEL / Rocky / Alma 8 or 9, Ubuntu 20.04+ | Yosys and Verilator need glibc 2.35: Ubuntu 22.04+, RHEL 10. OpenROAD and OpenSTA run from 2.28 |
 
-Check with `ldd --version`. Also needed: `/usr/bin/tclsh`, `/bin/tcsh`,
+Check with `ldd --version`. Also needed: `/usr/bin/tclsh`, `/bin/tcsh`, `/usr/bin/time` (GNU time),
 `xterm` and an X display, `python3`, and a current Chrome, Firefox or
 Edge. KLayout is needed only for the open flow's GDS stream-out. On Ubuntu:
 
 ```bash
-sudo apt-get install -y tcl tcsh xterm python3 vim-gtk3 klayout
+sudo apt-get install -y tcl tcsh time xterm python3 vim-gtk3 klayout
 ```
 
 On RHEL / Rocky / Alma (KLayout: [klayout.de](https://www.klayout.de/build.html)):
 
 ```bash
-sudo dnf install -y tcl tcsh xterm python3 gvim
+sudo dnf install -y tcl tcsh time xterm python3 gvim
 ```
 
 ## Install
