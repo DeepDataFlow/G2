@@ -71,7 +71,7 @@ sudo dnf install -y tcl tcsh xterm python3 gvim
 
 ```bash
 cd ~/g2_download          # the directory with the downloaded files
-./install.sh /tools/g2    # any directory you can write
+bash install.sh /tools/g2    # any directory you can write
 ```
 
 `install.sh` checks the host and the checksums, unpacks everything into
