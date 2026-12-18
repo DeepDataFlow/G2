@@ -1,0 +1,5 @@
+The run data of chip_earlgrey_asic (OpenTitan Earlgrey, NanGate45) is in /data/runs: v03f and v03h, each with genus/ (Genus synthesis) and innovus/<stage>/ (Innovus init to finish), each with log/ and rpt/.
+Compare versions v03f and v03h of chip_earlgrey_asic: synthesis (Genus) and APR (Innovus init to finish).
+For each stage give: setup WNS / TNS, hold WNS, DRC count, power, area, cell count, runtime, run errors and check (QA) results.
+Write one HTML page out.html in the current directory: a table of both versions per stage, which version is better and where they differ.
+Rules: read only. Do not change the run data and do not run any EDA tool. Write only out.html.
