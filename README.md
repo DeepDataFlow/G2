@@ -6,11 +6,11 @@ browser, and G2 manages projects, blocks, libraries, design data and tool
 runs for you: every run, every version and every result of a block in one
 place, one click away.
 
-![G2 Impl Status view comparing three runs of gcd](snapshot/g2_impl.png)
+![G2 version page of the CVA6 block at the IR stage](snapshot/g2_versions_ir.webp)
 
-*Three implementation runs of gcd compared in the Impl Status view:
-floorplan, die size, density, runtime and timing for each scenario, side
-by side.*
+*The version page of a CVA6 block at the IR stage: nine versions in a
+tree, and for each routed version its floorplan, static IR drop, power,
+VDD IR map and the row of steps it ran, from genus to clp.*
 
 This is the **Community Edition** (CE). It needs no license key. The
 current release is **[1.2.0](https://github.com/DeepDataFlow/G2/releases/tag/v1.2.0)**.
